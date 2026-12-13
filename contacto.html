@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | Autos MYC</title>
+    <meta name="description" content="Contact Autos MYC: phone, WhatsApp, e-mail and contact form for vehicle sales and consignment.">
+    <meta name="theme-color" content="#0a0b0e">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Contact | Autos MYC">
+    <meta property="og:description" content="Contact Autos MYC: phone, WhatsApp, e-mail and contact form for vehicle sales and consignment.">
+    <meta property="og:image" content="assets/img/hero-toyota-hilux.webp">
+    <link rel="icon" type="image/svg+xml" href="assets/img/logo-mark.svg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,600;0,700;0,800;1,600;1,700;1,800&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+    <!-- TOP BAR -->
+    <div class="top-bar">
+        <div class="container">
+            <span><i class="fas fa-phone"></i><a href="tel:+50689933921">+506 8993 3921</a> &nbsp;·&nbsp; <a href="tel:+50688766487">+506 8876 6487 (Marilyn)</a></span>
+            <span><i class="fas fa-envelope"></i><a href="mailto:AutosMYC@gmail.com">AutosMYC@gmail.com</a></span>
+        </div>
+    </div>
+
+    <!-- NAVBAR (identical on every page) -->
+    <nav class="navbar navbar-expand-xl navbar-dark navbar-myc sticky-top" aria-label="Main navigation">
+        <div class="container">
+            <a class="navbar-brand" href="index.html" aria-label="Autos MYC - Home">
+                <img src="assets/img/logo-nav.svg" alt="Autos MYC" class="brand-logo">
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="menu">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="historia.html">History</a></li>
+                    <li class="nav-item"><a class="nav-link" href="inventario.html">Inventory</a></li>
+                    <li class="nav-item"><a class="nav-link" href="galeria.html">Gallery</a></li>
+                    <li class="nav-item"><a class="nav-link" href="multimedia.html">Multimedia</a></li>
+                    <li class="nav-item"><a class="nav-link" href="ubicacion.html">Location</a></li>
+                    <li class="nav-item"><a class="nav-link" href="acerca.html">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="autor.html">Author</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="contacto.html" aria-current="page">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <header class="page-hero" style="--ph-img:url('../img/hyundai-tucson-white.jpeg')">
+        <span class="slash"></span><span class="slash s2"></span>
+        <div class="container">
+            <div class="crumb"><a href="index.html">Home</a> / <b>Contact</b></div>
+            <h1>Contact <span>us</span></h1>
+            <p>We are ready to help you find the right vehicle or sell yours.</p>
+        </div>
+    </header>
+
+    <section class="section-pad">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-4 reveal">
+                    <div class="contact-box h-100">
+                        <h3>Autos MYC</h3><hr>
+                        <div class="contact-line"><i class="fas fa-phone"></i><div><b>Autos MYC</b><a href="tel:+50689933921">+506 8993 3921</a></div></div>
+                        <div class="contact-line"><i class="fas fa-user"></i><div><b>Marilyn Cubero Gonzales</b><a href="tel:+50688766487">+506 8876 6487</a></div></div>
+                        <div class="contact-line"><i class="fas fa-envelope"></i><div><b>E-mail</b><a href="mailto:AutosMYC@gmail.com">AutosMYC@gmail.com</a></div></div>
+                        <div class="contact-line"><i class="fab fa-facebook"></i><div><b>Facebook</b><a href="https://www.facebook.com/camilo.arayaalpizar" target="_blank" rel="noopener">Official page</a></div></div>
+                        <div class="contact-line"><i class="fab fa-instagram"></i><div><b>Instagram</b><span>Coming soon</span></div></div>
+                        <div class="d-grid gap-2 mt-3">
+                            <a href="https://wa.me/50689933921" target="_blank" rel="noopener" class="btn btn-danger"><i class="fab fa-whatsapp"></i> WhatsApp Autos MYC</a>
+                            <a href="https://wa.me/50688766487" target="_blank" rel="noopener" class="btn btn-ghost"><i class="fab fa-whatsapp"></i> WhatsApp Marilyn</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-8 reveal d1">
+                    <div class="contact-box">
+                        <h3 class="mb-4">Contact form</h3>
+                        <div class="alert alert-success d-none" id="formOk" role="status">Thank you for contacting Autos MYC. Your e-mail app should open with your message ready to send.</div>
+                        <form id="contactForm" novalidate>
+                            <div class="row g-3">
+                                <div class="col-md-6"><label class="form-label" for="nombre">Full name</label><input type="text" id="nombre" name="nombre" class="form-control" autocomplete="name" required><div class="invalid-feedback"></div></div>
+                                <div class="col-md-6"><label class="form-label" for="correo">E-mail</label><input type="email" id="correo" name="correo" class="form-control" autocomplete="email" required><div class="invalid-feedback"></div></div>
+                                <div class="col-md-6"><label class="form-label" for="fechaNacimiento">Birth date</label><input type="date" id="fechaNacimiento" name="fechaNacimiento" class="form-control" required><div class="invalid-feedback"></div></div>
+                                <div class="col-md-6"><label class="form-label" for="edad">Calculated age</label><input type="number" id="edad" class="form-control" readonly placeholder="Calculated automatically"><input type="hidden" id="edadOculta" name="edad"></div>
+                                <div class="col-md-6"><label class="form-label d-block">Gender</label>
+                                    <div class="form-check form-check-inline"><input class="form-check-input" type="radio" name="genero" id="gM" value="Male"><label class="form-check-label" for="gM">Male</label></div>
+                                    <div class="form-check form-check-inline"><input class="form-check-input" type="radio" name="genero" id="gF" value="Female"><label class="form-check-label" for="gF">Female</label></div>
+                                    <div class="form-check form-check-inline"><input class="form-check-input" type="radio" name="genero" id="gO" value="Other"><label class="form-check-label" for="gO">Other</label></div>
+                                    <div class="small mt-1" id="generoError" style="display:none;color:#fca5a5">Select a gender.</div></div>
+                                <div class="col-md-6"><label class="form-label" for="ingreso">Income range</label>
+                                    <select id="ingreso" name="ingreso" class="form-select" required><option value="">Select...</option><option>Less than ₡500,000</option><option>₡500,000 - ₡1,000,000</option><option>₡1,000,000 - ₡2,000,000</option><option>More than ₡2,000,000</option></select><div class="invalid-feedback"></div></div>
+                                <div class="col-12"><label class="form-label" for="gradoAcademico">Academic degree <span class="text-muted text-lowercase">(hold Ctrl / Cmd to select several)</span></label>
+                                    <select id="gradoAcademico" name="grado" class="form-select" multiple size="5"><option>High school</option><option>Technical</option><option>University student</option><option>Bachelor's degree</option><option>Master's degree</option></select><div class="invalid-feedback">Select at least one option.</div></div>
+                                <div class="col-12"><label class="form-label" for="mensaje">Message</label><textarea id="mensaje" name="mensaje" rows="5" class="form-control" placeholder="Tell us which vehicle you want, or about the vehicle you want to consign..." required></textarea><div class="invalid-feedback"></div></div>
+                                <div class="col-12"><button type="submit" class="btn btn-danger btn-lg">Send message</button></div>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+            <div class="container"><nav class="pager" aria-label="Page navigation"><a class="prev" href="autor.html"><i class="fa-solid fa-arrow-left-long"></i><span><small>Previous</small>Author</span></a></nav></div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <div class="row gy-5">
+                <div class="col-lg-4">
+                    <!-- LOGO PLACEHOLDER: replace assets/img/logo.svg with the final logo (same file name) -->
+                    <img src="assets/img/logo.svg" alt="Autos MYC" class="foot-logo">
+                    <p>Vehicle sales and consignment in Costa Rica.<br><strong class="text-white">Driving trust. Delivering quality.</strong></p>
+                    <div class="soc">
+                        <a href="https://www.facebook.com/camilo.arayaalpizar" target="_blank" rel="noopener" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="https://wa.me/50689933921" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                        <a href="#" aria-label="Instagram (coming soon)" title="Instagram - coming soon"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+                <div class="col-sm-6 col-lg-3">
+                    <h5>Quick links</h5>
+                    <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="historia.html">History</a></li>
+                    <li><a href="inventario.html">Inventory</a></li>
+                    <li><a href="galeria.html">Gallery</a></li>
+                    <li><a href="multimedia.html">Multimedia</a></li>
+                    <li><a href="ubicacion.html">Location</a></li>
+                    <li><a href="acerca.html">About</a></li>
+                    <li><a href="autor.html">Author</a></li>
+                    <li><a href="contacto.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="col-sm-6 col-lg-5">
+                    <h5>Contact</h5>
+                    <ul class="fi">
+                        <li><i class="fas fa-phone"></i><a href="tel:+50689933921">+506 8993 3921</a> · Autos MYC</li>
+                        <li><i class="fas fa-phone"></i><a href="tel:+50688766487">+506 8876 6487</a> · Marilyn Cubero Gonzales</li>
+                        <li><i class="fas fa-envelope"></i><a href="mailto:AutosMYC@gmail.com">AutosMYC@gmail.com</a></li>
+                        <li><i class="fab fa-facebook"></i><a href="https://www.facebook.com/camilo.arayaalpizar" target="_blank" rel="noopener">Facebook</a></li>
+                        <li><i class="fab fa-whatsapp"></i><a href="https://wa.me/50689933921" target="_blank" rel="noopener">WhatsApp</a></li>
+                        <li><i class="fas fa-location-dot"></i><a href="ubicacion.html">How to get there</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <span>&copy; <span class="js-year">2026</span> Autos MYC. All rights reserved.</span>
+                <span>Website by Sebastián Cubero Morales · ISW-512</span>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WHATSAPP FLOATING BUTTON -->
+    <a href="https://wa.me/50689933921" class="whatsapp-float" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/js/main.js"></script>
+    <script src="assets/js/contacto.js"></script>
+</body>
+</html>
